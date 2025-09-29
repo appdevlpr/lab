@@ -1,0 +1,14 @@
+M3UA Interactive Scan Report
+==================================================
+
+Node: 10.0.1.100
+Decision: SCAN_DEEPER
+Timestamp: 2835.993723758
+
+Node: 10.0.1.101
+Decision: CONNECT
+Timestamp: 2835.993749435
+
+Node: 10.0.1.102
+Decision: SKIP
+Timestamp: 2835.993754174
